@@ -1,0 +1,7 @@
+member,review,label,negated,true,TF-IDF,SBERT,TF-IDF ok,SBERT ok
+Anas Alhamzi,The delivery was fast and everything arrived in perfect condition.,1,False,Positive,Positive,Positive,True,True
+Anas Alhamzi,I will never order from this shop again.,0,True,Negative,Negative,Negative,True,True
+Faris Alshahrani,"Honestly, the battery life is not bad at all for this price.",1,True,Positive,Negative,Positive,False,True
+Faris Alshahrani,"The update wasn't worth the wait, the app keeps crashing.",0,True,Negative,Negative,Negative,True,True
+Abdulaziz Alobaidi,The staff were welcoming and the coffee was amazing.,1,False,Positive,Positive,Positive,True,True
+Abdulaziz Alobaidi,The film had no real story and I left without finishing it.,0,True,Negative,Negative,Negative,True,True

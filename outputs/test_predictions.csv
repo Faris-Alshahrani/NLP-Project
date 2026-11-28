@@ -1,0 +1,448 @@
+text_original,text,source,label,negated,tfidf_pred,tfidf_p_pos,sbert_pred,sbert_p_pos,tfidf_ok,sbert_ok
+IT'S REALLY EASY.,it's really easy.,amazon,1,False,1,0.977,1,0.98,True,True
+I received my supposedly new motorola 375 and apparently there was not a match between the phone and the charger.,i received my supposedly new motorola 375 and apparently there was not a match between the phone and the charger.,amazon,0,True,0,0.02,0,0.0,True,True
+Everything about it is fine and reasonable for the price i.e.,everything about it is fine and reasonable for the price i.e.,amazon,1,False,1,0.951,1,0.988,True,True
+"If good intentions made a film great, then this film might be one of the greatest films ever made.","if good intentions made a film great, then this film might be one of the greatest films ever made.",imdb,1,False,1,0.98,1,0.999,True,True
+"I could not understand, what kind of idiot would produce this mess in the first place not to mention several season.","i could not understand, what kind of idiot would produce this mess in the first place not to mention several season.",imdb,0,True,0,0.024,0,0.0,True,True
+"However-the riingtones are not the best, and neither are the games.","however-the riingtones are not the best, and neither are the games.",amazon,0,True,0,0.291,0,0.012,True,True
+This is a great phone!.,this is a great phone!.,amazon,1,False,1,0.999,1,0.999,True,True
+"And the drinks are WEAK, people!","and the drinks are weak, people!",yelp,0,False,1,0.867,0,0.016,False,True
+RUDE & INCONSIDERATE MANAGEMENT.,rude & inconsiderate management.,yelp,0,False,0,0.007,0,0.001,True,True
+"Everyone is very attentive, providing excellent customer service.","everyone is very attentive, providing excellent customer service.",yelp,1,False,1,0.964,1,1.0,True,True
+The jerky camera movements were also annoying.,the jerky camera movements were also annoying.,imdb,0,False,0,0.147,0,0.003,True,True
+"It's a sad movie, but very good.","it's a sad movie, but very good.",imdb,1,False,1,0.989,1,0.943,True,True
+Please stay away from the shrimp stir fried noodles.,please stay away from the shrimp stir fried noodles.,yelp,0,False,0,0.007,0,0.001,True,True
+Hitchcock is a great director.,hitchcock is a great director.,imdb,1,False,1,0.997,1,1.0,True,True
+!....THE OWNERS REALLY REALLY need to quit being soooooo cheap let them wrap my freaking sandwich in two papers not one!,!....the owners really really need to quit being soooooo cheap let them wrap my freaking sandwich in two papers not one!,yelp,0,True,0,0.052,0,0.0,True,True
+The only consistent thread holding the series together were the amazing performances of Leni Parker and Anita LaSelva as the two Taelons in quiet idealogical conflict.,the only consistent thread holding the series together were the amazing performances of leni parker and anita laselva as the two taelons in quiet idealogical conflict.,imdb,0,False,1,0.908,1,1.0,False,False
+The classic Maine Lobster Roll was fantastic.,the classic maine lobster roll was fantastic.,yelp,1,False,1,0.946,1,0.994,True,True
+Returned 8 hours later.,returned 8 hours later.,amazon,0,False,0,0.306,0,0.008,True,True
+So in a nutshell: 1) The restaraunt smells like a combination of a dirty fish market and a sewer.,so in a nutshell: 1) the restaraunt smells like a combination of a dirty fish market and a sewer.,yelp,0,False,0,0.386,0,0.001,True,True
+As a sushi lover avoid this place by all means.,as a sushi lover avoid this place by all means.,yelp,0,False,0,0.202,0,0.003,True,True
+There is a brilliant twist ending.,there is a brilliant twist ending.,imdb,1,False,1,0.948,1,0.986,True,True
+The vanilla ice cream was creamy and smooth while the profiterole (choux) pastry was fresh enough.,the vanilla ice cream was creamy and smooth while the profiterole (choux) pastry was fresh enough.,yelp,1,False,1,0.861,1,1.0,True,True
+I've never been more insulted or felt disrespected.,i've never been more insulted or felt disrespected.,yelp,0,True,0,0.018,0,0.0,True,True
+STEAMBOAT WILLIE is an amazingly important film to our cinema history.,steamboat willie is an amazingly important film to our cinema history.,imdb,1,False,1,0.953,1,0.993,True,True
+I love their fries and their beans.,i love their fries and their beans.,yelp,1,False,1,0.99,1,0.999,True,True
+The art style has the appearance of crayon/pencil drawings and is wonderfully colorful and fanciful.,the art style has the appearance of crayon/pencil drawings and is wonderfully colorful and fanciful.,imdb,1,False,1,0.991,1,1.0,True,True
+Pretty awesome place.,pretty awesome place.,yelp,1,False,1,0.999,1,1.0,True,True
+Great food.,great food.,yelp,1,False,1,0.998,1,1.0,True,True
+"However, the ear pads come off easily and after only one week I lost one.","however, the ear pads come off easily and after only one week i lost one.",amazon,0,False,0,0.065,0,0.003,True,True
+"Overall, I would recommend this phone over the new Walkman.","overall, i would recommend this phone over the new walkman.",amazon,1,False,1,0.911,1,0.96,True,True
+All I have to say is the food was amazing!!!,all i have to say is the food was amazing!!!,yelp,1,False,1,0.982,1,1.0,True,True
+The soundtrack sucked.,the soundtrack sucked.,imdb,0,False,1,0.839,0,0.001,False,True
+"I really hope the team behind this movie makes more movies, and that they will continue to do so in their own, some kinda weird style.","i really hope the team behind this movie makes more movies, and that they will continue to do so in their own, some kinda weird style.",imdb,1,False,1,0.697,1,0.99,True,True
+However I needed some better instructions.,however i needed some better instructions.,amazon,0,False,0,0.495,0,0.089,True,True
+But it's just not funny.,but it's just not funny.,imdb,0,True,0,0.305,0,0.005,True,True
+The service here leaves a lot to be desired.,the service here leaves a lot to be desired.,yelp,0,False,0,0.274,0,0.13,True,True
+The steak and the shrimp are in my opinion the best entrees at GC.,the steak and the shrimp are in my opinion the best entrees at gc.,yelp,1,False,1,0.918,1,0.964,True,True
+This is just a great movie.,this is just a great movie.,imdb,1,False,1,0.999,1,1.0,True,True
+"They have a plethora of salads and sandwiches, and everything I've tried gets my seal of approval.","they have a plethora of salads and sandwiches, and everything i've tried gets my seal of approval.",yelp,1,False,1,0.986,1,0.935,True,True
+Great charger.,great charger.,amazon,1,False,1,0.999,1,1.0,True,True
+Special thanks to Dylan T. for the recommendation on what to order :) All yummy for my tummy.,special thanks to dylan t. for the recommendation on what to order :) all yummy for my tummy.,yelp,1,False,1,0.747,1,1.0,True,True
+#1 It Works - #2 It is Comfortable.,#1 it works - #2 it is comfortable.,amazon,1,False,1,0.974,1,0.999,True,True
+She carries the movie well.,she carries the movie well.,imdb,1,False,1,0.891,1,0.975,True,True
+Mic Doesn't work.,mic doesn't work.,amazon,0,True,0,0.006,0,0.001,True,True
+Poor Talk Time Performance.,poor talk time performance.,amazon,0,False,0,0.016,0,0.0,True,True
+"This movie suffered because of the writing, it needed more suspense.","this movie suffered because of the writing, it needed more suspense.",imdb,0,False,1,0.645,0,0.134,False,True
+I've owned this phone for 7 months now and can say that it's the best mobile phone I've had.,i've owned this phone for 7 months now and can say that it's the best mobile phone i've had.,amazon,1,False,1,0.843,1,1.0,True,True
+If you want a sandwich just go to any Firehouse!!!!!,if you want a sandwich just go to any firehouse!!!!!,yelp,1,False,1,0.664,1,0.599,True,True
+much better than the hard plastic cases.,much better than the hard plastic cases.,amazon,1,False,0,0.397,0,0.318,False,False
+I usually don't like headbands but this one is very lightweight & doesn't mess up my hair.,i usually don't like headbands but this one is very lightweight & doesn't mess up my hair.,amazon,1,True,0,0.056,1,0.931,False,True
+It's very attractive and appears to be of good quality.,it's very attractive and appears to be of good quality.,amazon,1,False,1,0.963,1,1.0,True,True
+The cinematography-if it can be called that-sucked.,the cinematography-if it can be called that-sucked.,imdb,0,False,0,0.087,0,0.001,True,True
+Sam Shepard's portrayal of a gung ho Marine was sobering.,sam shepard's portrayal of a gung ho marine was sobering.,imdb,1,False,0,0.342,1,0.859,False,True
+Cheap but hey it works.. Was pleasantly suprised given the low cost of this item.,cheap but hey it works.. was pleasantly suprised given the low cost of this item.,amazon,1,False,0,0.33,0,0.167,False,False
+Penne vodka excellent!,penne vodka excellent!,yelp,1,False,1,1.0,1,0.969,True,True
+"I like Armand Assante & my cable company's summary sounded interesting, so I watched it, twice already, and probably will again.","i like armand assante & my cable company's summary sounded interesting, so i watched it, twice already, and probably will again.",imdb,1,False,1,0.867,1,0.999,True,True
+"- Really, really good rice, all the time.","- really, really good rice, all the time.",yelp,1,False,1,0.929,1,0.722,True,True
+Best tater tots in the southwest.,best tater tots in the southwest.,yelp,1,False,1,0.965,1,0.801,True,True
+The dialogue sucked.,the dialogue sucked.,imdb,0,False,0,0.058,0,0.0,True,True
+He came running after us when he realized my husband had left his sunglasses on the table.,he came running after us when he realized my husband had left his sunglasses on the table.,yelp,1,False,0,0.159,1,0.799,False,True
+"The only real effects work is the presence of all the animals, and the integration of those into the scenes is some of the worst and most obvious blue/green-screen work I've ever seen.","the only real effects work is the presence of all the animals, and the integration of those into the scenes is some of the worst and most obvious blue/green-screen work i've ever seen.",imdb,0,False,0,0.063,0,0.221,True,True
+"Otherwise, don't even waste your time on this.","otherwise, don't even waste your time on this.",imdb,0,True,0,0.009,0,0.009,True,True
+The buffet is small and all the food they offered was BLAND.,the buffet is small and all the food they offered was bland.,yelp,0,False,1,0.547,0,0.003,False,True
+We also ordered the spinach and avocado salad; the ingredients were sad and the dressing literally had zero taste.,we also ordered the spinach and avocado salad; the ingredients were sad and the dressing literally had zero taste.,yelp,0,False,0,0.406,0,0.179,True,True
+Then the film just dropped the ball.,then the film just dropped the ball.,imdb,0,False,0,0.038,0,0.004,True,True
+"In the span of an hour, I had two people exclaim ""Whoa - is that the new phone on TV?!?","in the span of an hour, i had two people exclaim ""whoa - is that the new phone on tv?!?",amazon,1,False,1,0.581,0,0.001,True,False
+Do not waste your time.,do not waste your time.,imdb,0,True,0,0.0,0,0.011,True,True
+The only downside is the service.,the only downside is the service.,yelp,0,False,0,0.185,0,0.174,True,True
+"The puppets look really cheesy , not in a good way like in the Puppet Master 80's flicks.","the puppets look really cheesy , not in a good way like in the puppet master 80's flicks.",imdb,0,True,0,0.175,1,0.904,True,False
+the charger worked for about a week and then completely stopped charging my phone.,the charger worked for about a week and then completely stopped charging my phone.,amazon,0,False,0,0.082,0,0.001,True,True
+The scripting of the subtle comedy is unmatched by any movie in recent years.,the scripting of the subtle comedy is unmatched by any movie in recent years.,imdb,1,False,1,0.863,0,0.005,True,False
+"Probably never coming back, and wouldn't recommend it.","probably never coming back, and wouldn't recommend it.",yelp,0,True,0,0.211,0,0.078,True,True
+"But ""Tiny Toons"" kept the 90's vibe and delivered one of the most popular, funny, and underrated cartoons ever created.","but ""tiny toons"" kept the 90's vibe and delivered one of the most popular, funny, and underrated cartoons ever created.",imdb,1,False,1,0.922,1,0.891,True,True
+"I know that Jim O'Connor was very energetic and that nobody could be as much as him, but George was well dull.","i know that jim o'connor was very energetic and that nobody could be as much as him, but george was well dull.",imdb,0,False,0,0.329,1,0.911,True,False
+Were JERKS on the phone.,were jerks on the phone.,amazon,0,False,0,0.2,0,0.0,True,True
+Her role was played well.,her role was played well.,imdb,1,False,1,0.937,1,1.0,True,True
+"If you want a movie that's not gross but gives you some chills, this is a great choice.","if you want a movie that's not gross but gives you some chills, this is a great choice.",imdb,1,True,1,0.824,1,0.99,True,True
+If it was to turn my good day feeling into a night of disturbing memories than I guess he succeeded.,if it was to turn my good day feeling into a night of disturbing memories than i guess he succeeded.,imdb,0,False,1,0.892,1,0.926,False,False
+"As they say in Canada, This is the fun game, aye.","as they say in canada, this is the fun game, aye.",imdb,1,False,1,0.898,1,0.904,True,True
+"The chains, which I'm no fan of, beat this place easily.","the chains, which i'm no fan of, beat this place easily.",yelp,0,True,0,0.098,0,0.091,True,True
+The Heart Attack Grill in downtown Vegas is an absolutely flat-lined excuse for a restaurant.,the heart attack grill in downtown vegas is an absolutely flat-lined excuse for a restaurant.,yelp,0,False,1,0.642,1,0.791,False,False
+Gets a signal when other Verizon phones won't.,gets a signal when other verizon phones won't.,amazon,1,True,0,0.267,0,0.024,False,False
+We are so glad we found this place.,we are so glad we found this place.,yelp,1,False,1,0.778,1,1.0,True,True
+Its a total package.,its a total package.,amazon,1,False,0,0.195,1,0.699,False,True
+Everything stinks.,everything stinks.,imdb,0,False,0,0.425,0,0.0,True,True
+If you are reading this please don't go there.,if you are reading this please don't go there.,yelp,0,True,0,0.029,0,0.159,True,True
+And none of the tones is acceptable.,and none of the tones is acceptable.,amazon,0,False,0,0.161,0,0.013,True,True
+You won't be disappointed.,you won't be disappointed.,yelp,1,True,0,0.011,0,0.003,False,False
+It also took her forever to bring us the check when we asked for it.,it also took her forever to bring us the check when we asked for it.,yelp,0,False,0,0.038,0,0.323,True,True
+2 times - Very Bad Customer Service !,2 times - very bad customer service !,yelp,0,False,0,0.004,0,0.0,True,True
+"Woa, talk about awful.","woa, talk about awful.",imdb,0,False,0,0.013,0,0.0,True,True
+All it took was one drop from about 6 inches above the kitchen counter and it was cracked.I am not impressed and I am not laughing.,all it took was one drop from about 6 inches above the kitchen counter and it was cracked.i am not impressed and i am not laughing.,amazon,0,True,0,0.023,0,0.003,True,True
+The battery is unreliable as well as the service use antena.,the battery is unreliable as well as the service use antena.,amazon,0,False,0,0.436,0,0.189,True,True
+So just beware.,so just beware.,amazon,0,False,0,0.393,0,0.086,True,True
+"In conclusion, I will not bother with this movie because a volcano in Los Angeles is nothing but nonsense.","in conclusion, i will not bother with this movie because a volcano in los angeles is nothing but nonsense.",imdb,0,True,0,0.021,0,0.001,True,True
+"I received my orders well within the shipping timeframe, everything was in good working order and overall, I am very excited to have this source.","i received my orders well within the shipping timeframe, everything was in good working order and overall, i am very excited to have this source.",amazon,1,False,1,0.994,1,1.0,True,True
+Waitress was a little slow in service.,waitress was a little slow in service.,yelp,0,False,0,0.05,0,0.052,True,True
+"too bad cause I know it's family owned, I really wanted to like this place.","too bad cause i know it's family owned, i really wanted to like this place.",yelp,0,False,0,0.243,1,0.986,True,False
+"It was forced, like everything in this movie.","it was forced, like everything in this movie.",imdb,0,False,1,0.59,0,0.0,False,True
+"you can even take self portraits with the outside (exterior) display, very cool.","you can even take self portraits with the outside (exterior) display, very cool.",amazon,1,False,1,0.839,1,1.0,True,True
+We've have gotten a much better service from the pizza place next door than the services we received from this restaurant.,we've have gotten a much better service from the pizza place next door than the services we received from this restaurant.,yelp,0,False,0,0.465,0,0.003,True,True
+Seafood was limited to boiled shrimp and crab legs but the crab legs definitely did not taste fresh.,seafood was limited to boiled shrimp and crab legs but the crab legs definitely did not taste fresh.,yelp,0,True,0,0.431,0,0.036,True,True
+"Despite how hard I rate businesses, its actually rare for me to give a 1 star.","despite how hard i rate businesses, its actually rare for me to give a 1 star.",yelp,0,False,1,0.512,0,0.044,False,True
+"The film succeeds despite, or perhaps because of, an obviously meagre budget.","the film succeeds despite, or perhaps because of, an obviously meagre budget.",imdb,1,False,0,0.401,0,0.0,False,False
+You can't beat that.,you can't beat that.,yelp,1,True,0,0.029,0,0.0,False,False
+For the price this was a great deal.,for the price this was a great deal.,amazon,1,False,1,0.951,1,0.996,True,True
+Don't make the same mistake that I did and please don't buy this phone.,don't make the same mistake that i did and please don't buy this phone.,amazon,0,True,0,0.01,0,0.0,True,True
+They really want to make your experience a good one.,they really want to make your experience a good one.,yelp,1,False,1,0.928,1,0.939,True,True
+"What SHOULD have been a hilarious, yummy Christmas Eve dinner to remember was the biggest fail of the entire trip for us.","what should have been a hilarious, yummy christmas eve dinner to remember was the biggest fail of the entire trip for us.",yelp,0,False,1,0.721,1,0.719,False,False
+Every single character was hilarious and deserved to be called a lead.,every single character was hilarious and deserved to be called a lead.,imdb,1,False,1,0.673,1,0.58,True,True
+My husband and I ate lunch here and were very disappointed with the food and service.,my husband and i ate lunch here and were very disappointed with the food and service.,yelp,0,False,0,0.233,0,0.002,True,True
+All of the main players are mesmerising.,all of the main players are mesmerising.,imdb,1,False,1,0.763,1,0.987,True,True
+"But now that it is ""out of warranty"" the same problems reoccure.Bottom line... put your money somewhere else... Cingular will not support it.","but now that it is ""out of warranty"" the same problems reoccure.bottom line... put your money somewhere else... cingular will not support it.",amazon,0,True,0,0.002,0,0.007,True,True
+"It was too predictable, even for a chick flick.","it was too predictable, even for a chick flick.",imdb,0,False,0,0.046,0,0.001,True,True
+There's barely a boring moment in the film and there are plenty of humorous parts.,there's barely a boring moment in the film and there are plenty of humorous parts.,imdb,1,False,0,0.385,0,0.098,False,False
+"What possesed me to get this junk, I have no idea...","what possesed me to get this junk, i have no idea...",amazon,0,True,0,0.078,0,0.0,True,True
+Linda Cardellini is the only thing good in this film.,linda cardellini is the only thing good in this film.,imdb,1,False,1,0.792,1,0.923,True,True
+Design Flaw?.,design flaw?.,amazon,0,False,0,0.21,0,0.001,True,True
+"At a time when it seems that film animation has been dominated by Disney/Pixar's CGI masterpieces, it is both refreshing and comforting to know that Miyazaki is still relying on traditional hand-drawn animation to tell his charming and enchanting stories.","at a time when it seems that film animation has been dominated by disney/pixar's cgi masterpieces, it is both refreshing and comforting to know that miyazaki is still relying on traditional hand-drawn animation to tell his charming and enchanting stories.",imdb,1,False,1,0.99,1,1.0,True,True
+Their frozen margaritas are WAY too sugary for my taste.,their frozen margaritas are way too sugary for my taste.,yelp,0,False,1,0.528,1,0.517,False,False
+Spend your money elsewhere.,spend your money elsewhere.,yelp,0,False,0,0.011,0,0.01,True,True
+$50 Down the drain.,$50 down the drain.,amazon,0,False,0,0.247,0,0.0,True,True
+Simply beautiful.,simply beautiful.,imdb,1,False,1,0.981,1,1.0,True,True
+"Best Buffet in town, for the price you cannot beat it.","best buffet in town, for the price you cannot beat it.",yelp,1,False,1,0.923,0,0.194,True,False
+""" But ""Storm Trooper"" is not even bad enough to make it to the list of wonderfully terrible movies.",""" but ""storm trooper"" is not even bad enough to make it to the list of wonderfully terrible movies.",imdb,0,True,0,0.002,0,0.025,True,True
+Hard to judge whether these sides were good because we were grossed out by the melted styrofoam and didn't want to eat it for fear of getting sick.,hard to judge whether these sides were good because we were grossed out by the melted styrofoam and didn't want to eat it for fear of getting sick.,yelp,0,True,0,0.369,0,0.079,True,True
+They also have the best cheese crisp in town.,they also have the best cheese crisp in town.,yelp,1,False,1,0.997,1,0.996,True,True
+Logitech Bluetooth Headset is a 10!.,logitech bluetooth headset is a 10!.,amazon,1,False,1,0.98,1,0.97,True,True
+"The use of slow-motion needlessly repeats itself throughout the movie but is well backed up by bad acting (and bad is a kind word here), no continuity, scenes that are thrown in for no reason whatsoever, vehicles that looked like they were made from a Corn Flakes box and a directorial style that bordered on stupidity.","the use of slow-motion needlessly repeats itself throughout the movie but is well backed up by bad acting (and bad is a kind word here), no continuity, scenes that are thrown in for no reason whatsoever, vehicles that looked like they were made from a corn flakes box and a directorial style that bordered on stupidity.",imdb,0,True,0,0.028,0,0.001,True,True
+Wow very spicy but delicious.,wow very spicy but delicious.,yelp,1,False,1,0.995,1,1.0,True,True
+This battery is an excellent bargain!,this battery is an excellent bargain!,amazon,1,False,1,0.989,1,1.0,True,True
+"I'm glad the film didn't go for the most obvious choice, as a lesser film certainly would have.","i'm glad the film didn't go for the most obvious choice, as a lesser film certainly would have.",imdb,1,True,1,0.794,1,0.994,True,True
+I'm trying to return it for a refund.,i'm trying to return it for a refund.,amazon,0,False,0,0.012,0,0.0,True,True
+By far the BEST cheesecurds we have ever had!,by far the best cheesecurds we have ever had!,yelp,1,False,1,0.833,1,0.95,True,True
+This is one of the best Italian thrillers of the early 70's.,this is one of the best italian thrillers of the early 70's.,imdb,1,False,1,0.993,1,0.986,True,True
+AMAZON SUCKS.,amazon sucks.,amazon,0,False,0,0.134,0,0.0,True,True
+I ordered this product first and was unhappy with it immediately.,i ordered this product first and was unhappy with it immediately.,amazon,0,False,0,0.333,0,0.089,True,True
+"Nice, spicy and tender.","nice, spicy and tender.",yelp,1,False,1,0.996,1,1.0,True,True
+10 out of 10 for both the movie and trilogy.,10 out of 10 for both the movie and trilogy.,imdb,1,False,1,0.979,1,0.977,True,True
+"The film gives meaning to the phrase, ""Never in the history of human conflict has so much been owed by so many to so few.","the film gives meaning to the phrase, ""never in the history of human conflict has so much been owed by so many to so few.",imdb,1,True,1,0.716,1,0.748,True,True
+AN HOUR... seriously?,an hour... seriously?,yelp,0,False,1,0.595,0,0.0,False,True
+It was probably dirt.,it was probably dirt.,yelp,0,False,0,0.045,0,0.0,True,True
+The warm beer didn't help.,the warm beer didn't help.,yelp,0,True,0,0.357,0,0.012,True,True
+"Every time he opened his mouth you expect to hear, ""you see kids..."" Pulling the plug was a mercy killing for this horrible show.","every time he opened his mouth you expect to hear, ""you see kids..."" pulling the plug was a mercy killing for this horrible show.",imdb,0,False,0,0.046,0,0.001,True,True
+"However, after finally watching this film, I realized that not only had I had a closed mind to the brilliance it depicts, I also found myself watching it over and over again.","however, after finally watching this film, i realized that not only had i had a closed mind to the brilliance it depicts, i also found myself watching it over and over again.",imdb,1,True,0,0.388,1,0.993,False,True
+"Yeah, the movie pretty much sucked.","yeah, the movie pretty much sucked.",imdb,0,False,0,0.144,0,0.001,True,True
+"In a word, it is embarrassing.","in a word, it is embarrassing.",imdb,0,False,0,0.18,0,0.0,True,True
+Very poor service.,very poor service.,yelp,0,False,0,0.008,0,0.0,True,True
+"I felt asleep the first time I watched it, so I can recommend it for insomniacs.","i felt asleep the first time i watched it, so i can recommend it for insomniacs.",imdb,0,False,1,0.826,1,0.998,False,False
+(It works!),(it works!),amazon,1,False,1,0.993,1,0.997,True,True
+The scenes are often funny and occasionally touching as the characters evaluate their lives and where they are going.,the scenes are often funny and occasionally touching as the characters evaluate their lives and where they are going.,imdb,1,False,1,0.964,1,1.0,True,True
+This is an Outstanding little restaurant with some of the Best Food I have ever tasted.,this is an outstanding little restaurant with some of the best food i have ever tasted.,yelp,1,False,1,0.933,1,1.0,True,True
+You will leave the theater wanting to go out and dance under the stars.,you will leave the theater wanting to go out and dance under the stars.,imdb,1,False,1,0.729,0,0.162,True,False
+We literally sat there for 20 minutes with no one asking to take our order.,we literally sat there for 20 minutes with no one asking to take our order.,yelp,0,True,0,0.069,0,0.01,True,True
+But I thought his acting was skilled.,but i thought his acting was skilled.,imdb,1,False,0,0.157,0,0.384,False,False
+I didn't think that the instructions provided were helpful to me.,i didn't think that the instructions provided were helpful to me.,amazon,0,True,0,0.067,0,0.001,True,True
+I loved the bacon wrapped dates.,i loved the bacon wrapped dates.,yelp,1,False,1,0.988,1,0.673,True,True
+Battery is terrible.,battery is terrible.,amazon,0,False,0,0.076,0,0.0,True,True
+I would not recommend this item to anyone.,i would not recommend this item to anyone.,amazon,0,True,0,0.017,0,0.031,True,True
+An hour and a half I wish I could bring back.,an hour and a half i wish i could bring back.,imdb,0,False,0,0.36,0,0.007,True,True
+"The result is a powerhouse achievement, made more timely now perhaps because of our culture's disturbing fascination with celebrity, and it's distorted interpretations of fame.","the result is a powerhouse achievement, made more timely now perhaps because of our culture's disturbing fascination with celebrity, and it's distorted interpretations of fame.",imdb,1,False,0,0.488,0,0.11,False,False
+Linked to my phone without effort.,linked to my phone without effort.,amazon,1,True,0,0.447,0,0.001,False,False
+Great Pizza and Salads!,great pizza and salads!,yelp,1,False,1,0.999,1,1.0,True,True
+Phone now holds charge like it did when it was new.,phone now holds charge like it did when it was new.,amazon,1,False,0,0.14,1,0.663,False,True
+"Even allowing for poor production values for the time (1971) and the format (some kind of mini-series), this is baaaaaad.","even allowing for poor production values for the time (1971) and the format (some kind of mini-series), this is baaaaaad.",imdb,0,False,0,0.32,0,0.0,True,True
+Worked very well paired with a Treo 700w and as a Skype headset on my PC (using a USB Bluetooth transceiver).,worked very well paired with a treo 700w and as a skype headset on my pc (using a usb bluetooth transceiver).,amazon,1,False,1,0.992,1,0.99,True,True
+"Uncomfortable In the Ear, Don't use with LG VX9900 (EnV).","uncomfortable in the ear, don't use with lg vx9900 (env).",amazon,0,True,0,0.059,0,0.023,True,True
+"On the ground, right next to our table was a large, smeared, been-stepped-in-and-tracked-everywhere pile of green bird poop.","on the ground, right next to our table was a large, smeared, been-stepped-in-and-tracked-everywhere pile of green bird poop.",yelp,0,False,1,0.677,0,0.0,False,True
+"And, FINALLY, after all that, we get to an ending that would've been great had it been handled by competent people and not Jerry Falwell.","and, finally, after all that, we get to an ending that would've been great had it been handled by competent people and not jerry falwell.",imdb,0,True,1,0.548,0,0.082,False,True
+The dialogue is atrocious.,the dialogue is atrocious.,imdb,0,False,0,0.327,0,0.0,True,True
+All this movie does is make you sick watching all these slackers make excuses for their stupid actions for 90 minutes.,all this movie does is make you sick watching all these slackers make excuses for their stupid actions for 90 minutes.,imdb,0,False,0,0.056,0,0.0,True,True
+"But, in any case, the best part is, you can download these pictures to your laptop using IR, or even send pictures from your laptop to the phone.","but, in any case, the best part is, you can download these pictures to your laptop using ir, or even send pictures from your laptop to the phone.",amazon,1,False,0,0.245,0,0.275,False,False
+"The food was very good and I enjoyed every mouthful, an enjoyable relaxed venue for couples small family groups etc.","the food was very good and i enjoyed every mouthful, an enjoyable relaxed venue for couples small family groups etc.",yelp,1,False,1,1.0,1,1.0,True,True
+Awful.,awful.,imdb,0,False,0,0.0,0,0.0,True,True
+the movie is littered with overt racial slurs towards the black cast members and in return the whites are depicted as morons and boobs.,the movie is littered with overt racial slurs towards the black cast members and in return the whites are depicted as morons and boobs.,imdb,0,False,1,0.832,0,0.002,False,True
+I was not impressed by this product.,i was not impressed by this product.,amazon,0,True,0,0.004,0,0.1,True,True
+"Then I watched it again two Sundays ago (March 20th, 2005) and I began to really enjoy it and this time I taped the entire thing.","then i watched it again two sundays ago (march 20th, 2005) and i began to really enjoy it and this time i taped the entire thing.",imdb,1,False,0,0.282,1,0.958,False,True
+Anne Heche was utterly convincing.,anne heche was utterly convincing.,imdb,1,False,0,0.137,1,0.964,False,True
+disappointed.,disappointed.,amazon,0,False,0,0.002,0,0.0,True,True
+The Greek dressing was very creamy and flavorful.,the greek dressing was very creamy and flavorful.,yelp,1,False,1,0.986,1,0.996,True,True
+This is a GREAT place to eat!,this is a great place to eat!,yelp,1,False,1,0.986,1,1.0,True,True
+She ordered a toasted English muffin that came out untoasted.,she ordered a toasted english muffin that came out untoasted.,yelp,0,False,0,0.26,0,0.165,True,True
+We won't be returning.,we won't be returning.,yelp,0,True,0,0.011,0,0.0,True,True
+"When I first watched this movie, in the 80s, I loved it.","when i first watched this movie, in the 80s, i loved it.",imdb,1,False,1,0.849,1,0.999,True,True
+"Love the margaritas, too!","love the margaritas, too!",yelp,1,False,1,0.954,1,1.0,True,True
+"I have 2-3 bars on my cell phone when I am home, but you cant not hear anything.","i have 2-3 bars on my cell phone when i am home, but you cant not hear anything.",amazon,0,True,0,0.108,0,0.012,True,True
+What on earth is Irons doing in this film?,what on earth is irons doing in this film?,imdb,0,False,1,0.721,1,0.981,False,False
+She was quite disappointed although some blame needs to be placed at her door.,she was quite disappointed although some blame needs to be placed at her door.,yelp,0,False,0,0.031,0,0.003,True,True
+"The staff are great, the ambiance is great.","the staff are great, the ambiance is great.",yelp,1,False,1,0.997,1,0.998,True,True
+People couldnt hear me talk and I had to pull out the earphone and talk on the phone.,people couldnt hear me talk and i had to pull out the earphone and talk on the phone.,amazon,0,False,0,0.28,0,0.0,True,True
+"The acting is like watching wooden puppets moving around and reading from a book, that's how bad it is.","the acting is like watching wooden puppets moving around and reading from a book, that's how bad it is.",imdb,0,False,0,0.05,0,0.001,True,True
+"Overall, I don't think that I would take my parents to this place again because they made most of the similar complaints that I silently felt too.","overall, i don't think that i would take my parents to this place again because they made most of the similar complaints that i silently felt too.",yelp,0,True,0,0.169,0,0.057,True,True
+Not tasty and the texture was just nasty.,not tasty and the texture was just nasty.,yelp,0,True,0,0.25,1,0.777,True,False
+I was shocked because no signs indicate cash only.,i was shocked because no signs indicate cash only.,yelp,0,True,0,0.013,0,0.0,True,True
+The original Body and Soul (1947) is a masterpiece.,the original body and soul (1947) is a masterpiece.,imdb,1,False,1,0.983,1,1.0,True,True
+"However, the keypads are so tinny that I sometimes reach the wrong buttons.","however, the keypads are so tinny that i sometimes reach the wrong buttons.",amazon,0,False,0,0.127,0,0.454,True,True
+We have tried 2 units and they both failed within 2 months.. Pros,we have tried 2 units and they both failed within 2 months.. pros,amazon,0,False,1,0.542,0,0.0,False,True
+She's poised and amazing.,she's poised and amazing.,imdb,1,False,1,1.0,1,1.0,True,True
+Utter crap.. Sound quality is TERRIBLE.,utter crap.. sound quality is terrible.,amazon,0,False,0,0.022,0,0.0,True,True
+I am far from a sushi connoisseur but I can definitely tell the difference between good food and bad food and this was certainly bad food.,i am far from a sushi connoisseur but i can definitely tell the difference between good food and bad food and this was certainly bad food.,yelp,0,False,0,0.121,0,0.016,True,True
+The battery is completely useless to me.,the battery is completely useless to me.,amazon,0,False,0,0.035,0,0.065,True,True
+"Great it was new packaged nice works good, no problems and it came in less time then I expected!!!!","great it was new packaged nice works good, no problems and it came in less time then i expected!!!!",amazon,1,True,1,0.993,0,0.161,True,False
+"(It wasn't busy either) Also, the building was FREEZING cold.","(it wasn't busy either) also, the building was freezing cold.",yelp,0,True,0,0.026,0,0.174,True,True
+"every thing on phone work perfectly, she like it.","every thing on phone work perfectly, she like it.",amazon,1,False,1,0.626,1,0.994,True,True
+"A week later after I activated it, it suddenly died.","a week later after i activated it, it suddenly died.",amazon,0,False,0,0.198,0,0.001,True,True
+"I really loved the story line and the poler bear was kinda cute.But if anyone has a question about Fort Steele, just ask away:)","i really loved the story line and the poler bear was kinda cute.but if anyone has a question about fort steele, just ask away:)",imdb,1,False,1,0.934,1,1.0,True,True
+Everything on the menu is terrific and we were also thrilled that they made amazing accommodations for our vegetarian daughter.,everything on the menu is terrific and we were also thrilled that they made amazing accommodations for our vegetarian daughter.,yelp,1,False,1,0.98,1,0.997,True,True
+"This movie is so mind-bendingly awful, it couldn't have even been created.","this movie is so mind-bendingly awful, it couldn't have even been created.",imdb,0,True,0,0.086,0,0.001,True,True
+It is unusable in a moving car at freeway speed.,it is unusable in a moving car at freeway speed.,amazon,0,False,1,0.686,0,0.003,False,True
+It's AGGRAVATING!,it's aggravating!,amazon,0,False,1,0.853,0,0.004,False,True
+It really created a unique feeling though.,it really created a unique feeling though.,imdb,1,False,0,0.497,1,1.0,False,True
+Doesn't Work.,doesn't work.,amazon,0,True,0,0.001,0,0.001,True,True
+"The service was a little slow , considering that were served by 3 people servers so the food was coming in a slow pace.","the service was a little slow , considering that were served by 3 people servers so the food was coming in a slow pace.",yelp,0,False,0,0.011,0,0.0,True,True
+"Excellent product, I am very satisfied with the purchase.","excellent product, i am very satisfied with the purchase.",amazon,1,False,1,0.995,1,1.0,True,True
+I even dropped this phone into a stream and it was submerged for 15 seconds and it still works great!,i even dropped this phone into a stream and it was submerged for 15 seconds and it still works great!,amazon,1,False,1,0.984,0,0.002,True,False
+"I started this review with two stars, but I'm editing it to give it only one.","i started this review with two stars, but i'm editing it to give it only one.",yelp,0,False,0,0.193,0,0.257,True,True
+I knew when I saw the film that more great things were to come from this gifted actor.,i knew when i saw the film that more great things were to come from this gifted actor.,imdb,1,False,1,0.879,1,1.0,True,True
+The kids play area is NASTY!,the kids play area is nasty!,yelp,0,False,1,0.587,0,0.003,False,True
+This is a great little item.,this is a great little item.,amazon,1,False,1,0.998,1,1.0,True,True
+I had to wait over 30 minutes to get my drink and longer to get 2 arepas.,i had to wait over 30 minutes to get my drink and longer to get 2 arepas.,yelp,0,False,0,0.035,0,0.02,True,True
+"Actually, the graphics were good at the time.","actually, the graphics were good at the time.",imdb,1,False,0,0.487,1,0.607,False,True
+Exceptionally bad!,exceptionally bad!,imdb,0,False,0,0.0,0,0.0,True,True
+It's a great place and I highly recommend it.,it's a great place and i highly recommend it.,yelp,1,False,1,1.0,1,1.0,True,True
+It has all the features I want,it has all the features i want,amazon,1,False,1,0.899,1,0.992,True,True
+It's a shame to see good actors like Thomerson and James make a living in a mess like this.,it's a shame to see good actors like thomerson and james make a living in a mess like this.,imdb,0,False,1,0.96,0,0.16,False,True
+And those baby owls were adorable.,and those baby owls were adorable.,imdb,1,False,1,0.886,1,0.998,True,True
+"Classy/warm atmosphere, fun and fresh appetizers, succulent steaks (Baseball steak!!!!!","classy/warm atmosphere, fun and fresh appetizers, succulent steaks (baseball steak!!!!!",yelp,1,False,1,0.987,1,0.999,True,True
+"How can you call yourself a steakhouse if you can't properly cook a steak, I don't understand!","how can you call yourself a steakhouse if you can't properly cook a steak, i don't understand!",yelp,0,True,0,0.09,0,0.003,True,True
+Disappointed with battery.,disappointed with battery.,amazon,0,False,0,0.026,0,0.001,True,True
+Really good product.,really good product.,amazon,1,False,1,0.998,1,1.0,True,True
+My phone doesn't slide around my car now and the grip prevents my phone from slipping out of my hand.,my phone doesn't slide around my car now and the grip prevents my phone from slipping out of my hand.,amazon,1,True,0,0.162,1,0.68,False,True
+"The worst, sappiest dialogue... I could go on and on.","the worst, sappiest dialogue... i could go on and on.",imdb,0,False,0,0.03,0,0.0,True,True
+I saw this short film on HBO the other day and absolutely loved it.,i saw this short film on hbo the other day and absolutely loved it.,imdb,1,False,1,0.943,1,1.0,True,True
+Waitress was good though!,waitress was good though!,yelp,1,False,1,0.985,1,0.999,True,True
+I wouldn't recommend buying this product.,i wouldn't recommend buying this product.,amazon,0,True,0,0.174,1,0.665,True,False
+"It showed exactly how the government and the scientist argued for humanity and the reasons of the ""gadget"".","it showed exactly how the government and the scientist argued for humanity and the reasons of the ""gadget"".",imdb,1,False,1,0.949,1,0.92,True,True
+Better than expected.,better than expected.,amazon,1,False,0,0.421,0,0.0,False,False
+This may be the only bad film he ever made.,this may be the only bad film he ever made.,imdb,0,False,0,0.012,0,0.015,True,True
+The only place good for this film is in the garbage.,the only place good for this film is in the garbage.,imdb,0,False,1,0.957,0,0.001,False,True
+There is not a deal good enough that would drag me into that establishment again.,there is not a deal good enough that would drag me into that establishment again.,yelp,0,True,0,0.014,0,0.0,True,True
+"You can't relate with them, hell you barely can understand them.","you can't relate with them, hell you barely can understand them.",imdb,0,True,0,0.121,0,0.158,True,True
+"I didn't want the clip going over the top of my ear, causing discomfort.","i didn't want the clip going over the top of my ear, causing discomfort.",amazon,0,True,0,0.183,0,0.138,True,True
+The owners are super friendly and the staff is courteous.,the owners are super friendly and the staff is courteous.,yelp,1,False,1,0.988,1,0.998,True,True
+My Sanyo has survived dozens of drops on blacktop without ill effect.,my sanyo has survived dozens of drops on blacktop without ill effect.,amazon,1,True,1,0.524,0,0.055,True,False
+"Some applause should be given to the ""prelude"" however.","some applause should be given to the ""prelude"" however.",imdb,1,False,0,0.159,1,0.999,False,True
+"The decor is nice, and the piano music soundtrack is pleasant.","the decor is nice, and the piano music soundtrack is pleasant.",yelp,1,False,1,0.997,1,1.0,True,True
+The plastic breaks really easy on this clip.,the plastic breaks really easy on this clip.,amazon,0,False,0,0.38,0,0.196,True,True
+This is a stunning movie.,this is a stunning movie.,imdb,1,False,1,0.987,1,1.0,True,True
+"Sounds good reasonably priced and effective, Its that simple !","sounds good reasonably priced and effective, its that simple !",amazon,1,False,1,0.989,1,0.999,True,True
+Great for the jawbone.,great for the jawbone.,amazon,1,False,1,0.998,1,1.0,True,True
+I wasn't the least bit interested.,i wasn't the least bit interested.,imdb,0,True,0,0.012,0,0.001,True,True
+The script is a big flawed mess.,the script is a big flawed mess.,imdb,0,False,0,0.276,0,0.0,True,True
+I got home to see the driest damn wings ever!,i got home to see the driest damn wings ever!,yelp,0,False,0,0.361,1,0.986,True,False
+Nice headphones for the price and they work great!,nice headphones for the price and they work great!,amazon,1,False,1,0.995,1,1.0,True,True
+So Far So Good!.,so far so good!.,amazon,1,False,1,0.998,1,0.999,True,True
+Lasted one day and then blew up.,lasted one day and then blew up.,amazon,0,False,0,0.156,0,0.001,True,True
+"Nice quality build, unlike some cheap s*** out there.","nice quality build, unlike some cheap s*** out there.",amazon,1,False,0,0.473,1,0.998,False,True
+It was quite comfortable in the ear.,it was quite comfortable in the ear.,amazon,1,False,1,0.756,1,0.998,True,True
+"Sadly, Gordon Ramsey's Steak is a place we shall sharply avoid during our next trip to Vegas.","sadly, gordon ramsey's steak is a place we shall sharply avoid during our next trip to vegas.",yelp,0,False,1,0.954,1,0.563,False,False
+Best headset ever!!!.,best headset ever!!!.,amazon,1,False,1,0.763,1,0.961,True,True
+So I basically threw my money out the window for nothing.,so i basically threw my money out the window for nothing.,amazon,0,False,0,0.037,0,0.0,True,True
+The shrimp tender and moist.,the shrimp tender and moist.,yelp,1,False,1,0.818,1,0.92,True,True
+The vegetables are so fresh and the sauce feels like authentic Thai.,the vegetables are so fresh and the sauce feels like authentic thai.,yelp,1,False,1,0.897,1,0.998,True,True
+"The calls drop, the phone comes on and off at will, the screen goes black and the worst of all it stops ringing intermittently.","the calls drop, the phone comes on and off at will, the screen goes black and the worst of all it stops ringing intermittently.",amazon,0,False,0,0.025,0,0.006,True,True
+The plot has more holes than a pair of fishnet stockings and the direction and editing is astonishingly ham fisted.,the plot has more holes than a pair of fishnet stockings and the direction and editing is astonishingly ham fisted.,imdb,0,False,0,0.409,0,0.321,True,True
+"putting the race card aside, lets look at the major flaw in the film: they destroy latifa's character.","putting the race card aside, lets look at the major flaw in the film: they destroy latifa's character.",imdb,0,False,0,0.43,0,0.002,True,True
+Will be back again!,will be back again!,yelp,1,False,1,0.742,1,0.679,True,True
+Blue Ant is easy to use.,blue ant is easy to use.,amazon,1,False,1,0.955,1,0.966,True,True
+It looked like a wonderful story.,it looked like a wonderful story.,imdb,1,False,1,0.754,1,0.997,True,True
+And if that isn't enough of a mess of a movie for you - the picture is also marred with a constant use of studio sets and indoor exteriors.,and if that isn't enough of a mess of a movie for you - the picture is also marred with a constant use of studio sets and indoor exteriors.,imdb,0,True,0,0.391,0,0.016,True,True
+These were so good we ordered them twice.,these were so good we ordered them twice.,yelp,1,False,1,0.913,1,0.884,True,True
+Waiter was a jerk.,waiter was a jerk.,yelp,0,False,0,0.045,0,0.001,True,True
+"I love the camera, it's really pretty good quality.","i love the camera, it's really pretty good quality.",amazon,1,False,1,1.0,1,1.0,True,True
+Restored my phone to like new performance.,restored my phone to like new performance.,amazon,1,False,0,0.414,1,0.665,False,True
+The sweet potato fries were very good and seasoned well.,the sweet potato fries were very good and seasoned well.,yelp,1,False,1,0.998,1,1.0,True,True
+"At any rate this film stinks, its not funny, and Fulci should have stayed with giallo and supernatural zombie movies.","at any rate this film stinks, its not funny, and fulci should have stayed with giallo and supernatural zombie movies.",imdb,0,True,0,0.285,0,0.422,True,True
+fast service.,fast service.,amazon,1,False,1,0.674,1,0.846,True,True
+This phone tries very hard to do everything but fails at it's very ability to be a phone.,this phone tries very hard to do everything but fails at it's very ability to be a phone.,amazon,0,False,0,0.093,0,0.002,True,True
+"I have eaten here multiple times, and each time the food was delicious.","i have eaten here multiple times, and each time the food was delicious.",yelp,1,False,1,0.89,1,0.854,True,True
+Big Disappointment with calendar sync.,big disappointment with calendar sync.,amazon,0,False,0,0.033,0,0.008,True,True
+His acting alongside Olivia De Havilland was brilliant and the ending was fantastic!,his acting alongside olivia de havilland was brilliant and the ending was fantastic!,imdb,1,False,1,0.987,1,0.999,True,True
+I left with a stomach ache and felt sick the rest of the day.,i left with a stomach ache and felt sick the rest of the day.,yelp,0,False,1,0.88,0,0.004,False,True
+The staff are also very friendly and efficient.,the staff are also very friendly and efficient.,yelp,1,False,1,0.991,1,0.999,True,True
+"Lastly, the mozzarella sticks, they were the best thing we ordered.","lastly, the mozzarella sticks, they were the best thing we ordered.",yelp,1,False,1,0.877,1,0.869,True,True
+"The pizza tasted old, super chewy in not a good way.","the pizza tasted old, super chewy in not a good way.",yelp,0,True,0,0.13,0,0.234,True,True
+The food is very good for your typical bar food.,the food is very good for your typical bar food.,yelp,1,False,1,0.932,1,1.0,True,True
+So good I am going to have to review this place twice - once hereas a tribute to the place and once as a tribute to an event held here last night.,so good i am going to have to review this place twice - once hereas a tribute to the place and once as a tribute to an event held here last night.,yelp,1,False,1,0.834,1,0.998,True,True
+They keep getting better and better (this is my third one and I've had numerous Palms too).,they keep getting better and better (this is my third one and i've had numerous palms too).,amazon,1,False,0,0.306,1,0.978,False,True
+Earbud piece breaks easily.,earbud piece breaks easily.,amazon,0,False,0,0.093,0,0.002,True,True
+Food was delicious!,food was delicious!,yelp,1,False,1,0.899,1,1.0,True,True
+Love this product.,love this product.,amazon,1,False,1,0.988,1,1.0,True,True
+I advise you to look out for it.,i advise you to look out for it.,imdb,1,False,0,0.434,1,0.805,False,True
+"I have to use the smallest earpieces provided, but it stays on pretty well.","i have to use the smallest earpieces provided, but it stays on pretty well.",amazon,1,False,1,0.887,1,0.925,True,True
+"Finally, after three or four times the spring of the latch broke and I could not use it any longer on the visor.","finally, after three or four times the spring of the latch broke and i could not use it any longer on the visor.",amazon,0,True,0,0.058,0,0.267,True,True
+Just as good as when I had it more than a year ago!,just as good as when i had it more than a year ago!,yelp,1,False,1,0.626,1,1.0,True,True
+This place is great!!!!!!!!!!!!!!,this place is great!!!!!!!!!!!!!!,yelp,1,False,1,0.999,1,0.997,True,True
+Which is precisely why I am giving it such a bad review!,which is precisely why i am giving it such a bad review!,imdb,0,False,0,0.066,0,0.0,True,True
+Lange had become a great actress.,lange had become a great actress.,imdb,1,False,1,0.992,1,0.871,True,True
+The plug did not work very well.,the plug did not work very well.,amazon,0,True,0,0.033,0,0.003,True,True
+Everything about this product is wrong.First,everything about this product is wrong.first,amazon,0,False,0,0.327,0,0.02,True,True
+The problem I have is that they charge $11.99 for a sandwich that is no bigger than a Subway sub (which offers better and more amount of vegetables).,the problem i have is that they charge $11.99 for a sandwich that is no bigger than a subway sub (which offers better and more amount of vegetables).,yelp,0,True,0,0.412,0,0.0,True,True
+"The casting is also horrible, cause all you see is a really really BAD Actors, period.","the casting is also horrible, cause all you see is a really really bad actors, period.",imdb,0,False,0,0.491,0,0.0,True,True
+"Just whatever you do, avoid ""Groove"" as its the antithesis of all that is good about Human Traffic.","just whatever you do, avoid ""groove"" as its the antithesis of all that is good about human traffic.",imdb,0,False,0,0.262,1,0.932,True,False
+This movie totally grates on my nerves.,this movie totally grates on my nerves.,imdb,0,False,0,0.33,0,0.079,True,True
+His on screen presence shined thought even though there were other senior actors on the screen with him.,his on screen presence shined thought even though there were other senior actors on the screen with him.,imdb,1,False,1,0.815,1,0.994,True,True
+"Good food , good service .","good food , good service .",yelp,1,False,1,0.994,1,1.0,True,True
+A pretty good product.,a pretty good product.,amazon,1,False,1,0.999,1,1.0,True,True
+Those phones are working just fine now.,those phones are working just fine now.,amazon,1,False,1,0.723,1,0.647,True,True
+"He can bore you to pieces, and kill the momentum of a movie, quicker than anyone else.","he can bore you to pieces, and kill the momentum of a movie, quicker than anyone else.",imdb,0,False,1,0.519,0,0.333,False,True
+The patio seating was very comfortable.,the patio seating was very comfortable.,yelp,1,False,1,0.959,1,1.0,True,True
+"The best place in Vegas for breakfast (just check out a Sat, or Sun.","the best place in vegas for breakfast (just check out a sat, or sun.",yelp,1,False,1,0.994,1,1.0,True,True
+"One nice thing was that they added gratuity on the bill since our party was larger than 6 or 8, and they didn't expect more tip than that.","one nice thing was that they added gratuity on the bill since our party was larger than 6 or 8, and they didn't expect more tip than that.",yelp,1,True,0,0.242,0,0.293,False,False
+It presents a idyllic yet serious portrayal of the ups and downs of the characters lives.,it presents a idyllic yet serious portrayal of the ups and downs of the characters lives.,imdb,1,False,1,0.908,1,0.998,True,True
+"This item is great, installed it, let it charged up overnite and it has been working good every since with no problems","this item is great, installed it, let it charged up overnite and it has been working good every since with no problems",amazon,1,True,1,0.997,1,0.997,True,True
+Eclectic selection.,eclectic selection.,yelp,1,False,0,0.421,1,0.949,False,True
+A bit predictable.,a bit predictable.,imdb,0,False,0,0.155,0,0.003,True,True
+Its the best headset I have used.,its the best headset i have used.,amazon,1,False,1,0.98,1,0.973,True,True
+The acting was bad.,the acting was bad.,imdb,0,False,0,0.0,0,0.0,True,True
+They have great dinners.,they have great dinners.,yelp,1,False,1,0.999,1,1.0,True,True
+Food was so gooodd.,food was so gooodd.,yelp,1,False,0,0.113,0,0.018,False,False
+"The handsfree part works fine, but then the car tries to download the address book, and the Treo reboots.Overall, I still rate this device high.","the handsfree part works fine, but then the car tries to download the address book, and the treo reboots.overall, i still rate this device high.",amazon,1,False,1,0.981,0,0.466,True,False
+Never heard of any of them except Cole who was totally unbelievable in the part.,never heard of any of them except cole who was totally unbelievable in the part.,imdb,0,True,0,0.072,0,0.233,True,True
+"It was a bit too sweet, not really spicy enough, and lacked flavor.","it was a bit too sweet, not really spicy enough, and lacked flavor.",yelp,0,True,0,0.014,0,0.016,True,True
+"Just consider the excellent story, solid acting and look of the film as added bonuses.","just consider the excellent story, solid acting and look of the film as added bonuses.",imdb,1,False,1,0.967,1,1.0,True,True
+I love the look and feel of Samsung flipphones.,i love the look and feel of samsung flipphones.,amazon,1,False,1,0.979,1,0.997,True,True
+This place has it!,this place has it!,yelp,1,False,0,0.49,1,0.999,False,True
+Also its slim enough to fit into my alarm clock docking station without removing the case.,also its slim enough to fit into my alarm clock docking station without removing the case.,amazon,1,True,0,0.442,1,0.927,False,True
+My only complaint is the standard sound volume is a little low even when turned up to 5(of 5),my only complaint is the standard sound volume is a little low even when turned up to 5(of 5),amazon,0,False,0,0.187,1,0.521,True,False
+[...] down the drain because of a weak snap!,[...] down the drain because of a weak snap!,amazon,0,False,0,0.026,0,0.019,True,True
+The script looks as if only a rough draft was written and shooting began before a finished script was completed.,the script looks as if only a rough draft was written and shooting began before a finished script was completed.,imdb,0,False,0,0.024,0,0.111,True,True
+"Even when the women finally show up, there is no sign of improvement; the most expected things happen and by the time the film is over, you might be far asleep.","even when the women finally show up, there is no sign of improvement; the most expected things happen and by the time the film is over, you might be far asleep.",imdb,0,True,0,0.337,0,0.015,True,True
+EXCELLENT SERVICE!!!!!!!!.,excellent service!!!!!!!!.,amazon,1,False,1,0.984,1,0.86,True,True
+"Unfortunately, inexperience of direction meant that scene after scene passed with little in the way of dramatic tension or conflict.","unfortunately, inexperience of direction meant that scene after scene passed with little in the way of dramatic tension or conflict.",imdb,0,False,0,0.02,0,0.327,True,True
+worthless product.,worthless product.,amazon,0,False,0,0.418,0,0.0,True,True
+":-)Oh, the charger seems to work fine.",":-)oh, the charger seems to work fine.",amazon,1,False,0,0.383,1,0.958,False,True
+"Very good food, great atmosphere.1","very good food, great atmosphere.1",yelp,1,False,1,0.998,1,1.0,True,True
+"I think it was Robert Ryans best film, because he portrayed someone like my father, and he was a schizophrenic in real life,(my father) although he never murdered anyone but was affected more so during the second world war which made him worse.","i think it was robert ryans best film, because he portrayed someone like my father, and he was a schizophrenic in real life,(my father) although he never murdered anyone but was affected more so during the second world war which made him worse.",imdb,1,True,1,0.687,1,0.812,True,True
+Highly recommended A+,highly recommended a+,imdb,1,False,1,0.985,1,1.0,True,True
+Now I am getting angry and I want my damn pho.,now i am getting angry and i want my damn pho.,yelp,0,False,1,0.577,0,0.387,False,True
+John Wayne did an incredible job for being so young in the movie industry.,john wayne did an incredible job for being so young in the movie industry.,imdb,1,False,1,0.958,1,0.998,True,True
+"The performances are real and gripping, the crocdodile is extremely well done, indeed if the Black Water website is to be believed that's because they used real crocs and the swamp location is fabulous.","the performances are real and gripping, the crocdodile is extremely well done, indeed if the black water website is to be believed that's because they used real crocs and the swamp location is fabulous.",imdb,1,False,1,0.726,1,0.913,True,True
+"After 20 minutes wait, I got a table.","after 20 minutes wait, i got a table.",yelp,0,False,0,0.12,1,0.983,True,False
+After the disappointing dinner we went elsewhere for dessert.,after the disappointing dinner we went elsewhere for dessert.,yelp,0,False,0,0.07,0,0.004,True,True
+The file browser offers all the options that one needs.Handsfree is great.,the file browser offers all the options that one needs.handsfree is great.,amazon,1,False,1,0.978,1,0.959,True,True
+The commercials are the most misleading.,the commercials are the most misleading.,amazon,0,False,1,0.764,0,0.003,False,True
+But then they came back cold.,but then they came back cold.,yelp,0,False,0,0.023,0,0.004,True,True
+The battery runs down quickly.,the battery runs down quickly.,amazon,0,False,0,0.118,1,0.959,True,False
+"I was proven dead wrong by this sushi bar, not only because the quality is great, but the service is fast and the food, impeccable.","i was proven dead wrong by this sushi bar, not only because the quality is great, but the service is fast and the food, impeccable.",yelp,1,True,0,0.262,0,0.262,False,False
+Our server was very nice and attentive as were the other serving staff.,our server was very nice and attentive as were the other serving staff.,yelp,1,False,1,0.971,1,0.959,True,True
+.... Item arrived quickly and works great with my Metro PCS Samsung SCH-r450 slider phone and Sony Premium Sound in ear plugs.,.... item arrived quickly and works great with my metro pcs samsung sch-r450 slider phone and sony premium sound in ear plugs.,amazon,1,False,1,1.0,1,0.509,True,True
+"Top line: Don't waste your time and money on this one, its as bad as it comes.","top line: don't waste your time and money on this one, its as bad as it comes.",imdb,0,True,0,0.002,0,0.004,True,True
+"No additional ear gels provided, and no instructions whatsoever.","no additional ear gels provided, and no instructions whatsoever.",amazon,0,True,0,0.189,1,0.739,True,False
+"Horrible, horrible protector.","horrible, horrible protector.",amazon,0,False,0,0.01,0,0.001,True,True
+"Frozen pucks of disgust, with some of the worst people behind the register.","frozen pucks of disgust, with some of the worst people behind the register.",yelp,0,False,0,0.035,0,0.0,True,True
+Great Phone.,great phone.,amazon,1,False,1,0.998,1,1.0,True,True
+"Secondly, Hitchcock pretty much perfected the thriller and chase movie.","secondly, hitchcock pretty much perfected the thriller and chase movie.",imdb,1,False,1,0.597,1,0.981,True,True
+Great place to relax and have an awesome burger and beer.,great place to relax and have an awesome burger and beer.,yelp,1,False,1,0.998,1,1.0,True,True
+I am a fan of his ... This movie sucked really bad.,i am a fan of his ... this movie sucked really bad.,imdb,0,False,0,0.072,0,0.004,True,True
+"You learn a lot about the real inside emotions of people in this movie, and a lot about the movie business itself.","you learn a lot about the real inside emotions of people in this movie, and a lot about the movie business itself.",imdb,1,False,1,0.674,1,0.984,True,True
+The servers are not pleasant to deal with and they don't always honor Pizza Hut coupons.,the servers are not pleasant to deal with and they don't always honor pizza hut coupons.,yelp,0,True,0,0.078,0,0.0,True,True
+Overall I was not impressed and would not go back.,overall i was not impressed and would not go back.,yelp,0,True,0,0.01,0,0.0,True,True
+"Best service and food ever, Maria our server was so good and friendly she made our day.","best service and food ever, maria our server was so good and friendly she made our day.",yelp,1,False,1,0.998,1,0.996,True,True
+These are certainly very comfortable and functionality is decent.,these are certainly very comfortable and functionality is decent.,amazon,1,False,1,0.975,1,1.0,True,True
+I swung in to give them a try but was deeply disappointed.,i swung in to give them a try but was deeply disappointed.,yelp,0,False,0,0.372,0,0.026,True,True
+What a piece of junk.. I lose more calls on this phone.,what a piece of junk.. i lose more calls on this phone.,amazon,0,False,0,0.003,0,0.0,True,True
+See both films if you can.,see both films if you can.,imdb,1,False,1,0.73,1,0.983,True,True
+Generally; it just lacked imagination.,generally; it just lacked imagination.,imdb,0,False,0,0.021,0,0.0,True,True
+What a mistake.,what a mistake.,yelp,0,False,0,0.079,0,0.001,True,True
+"The seller is very understanding and patient, I would definitely buy from them again.","the seller is very understanding and patient, i would definitely buy from them again.",amazon,1,False,1,0.984,0,0.435,True,False
+I bought this phone as a replacement for my StarTac and have regretted it since.,i bought this phone as a replacement for my startac and have regretted it since.,amazon,0,False,1,0.65,0,0.123,False,True
+A great touch.,a great touch.,yelp,1,False,1,0.999,1,1.0,True,True
+The best example of how dumb the writing is when it's established that you can turn the zombie-students back into humans by removing a necklace containing a piece of the meteorite.,the best example of how dumb the writing is when it's established that you can turn the zombie-students back into humans by removing a necklace containing a piece of the meteorite.,imdb,0,False,0,0.487,0,0.002,True,True
+Also the area where my unit broke).- I'm not too fond of the magnetic strap.,also the area where my unit broke).- i'm not too fond of the magnetic strap.,amazon,0,True,0,0.008,1,0.684,True,False
+Very bad Experience!,very bad experience!,yelp,0,False,0,0.003,0,0.162,True,True
+The football scenes at the end were perplexing.,the football scenes at the end were perplexing.,imdb,0,False,0,0.076,0,0.141,True,True
+Superb Phone on a Great Network.,superb phone on a great network.,amazon,1,False,1,0.997,1,1.0,True,True
+":) Anyway, the plot flowed smoothly and the male-bonding scenes were a hoot.",":) anyway, the plot flowed smoothly and the male-bonding scenes were a hoot.",imdb,1,False,0,0.213,1,0.889,False,True
+I was amazed at the quick arrival of the two original lg cell phone batteries and and at a fraction of the price.,i was amazed at the quick arrival of the two original lg cell phone batteries and and at a fraction of the price.,amazon,1,False,1,0.889,1,0.915,True,True
+It was a pale color instead of nice and char and has NO flavor.,it was a pale color instead of nice and char and has no flavor.,yelp,0,True,1,0.742,0,0.414,False,True
+The nokia CA-42 USB cable did not work with my phone.,the nokia ca-42 usb cable did not work with my phone.,amazon,0,True,0,0.019,0,0.117,True,True
+As always the evening was wonderful and the food delicious!,as always the evening was wonderful and the food delicious!,yelp,1,False,1,0.996,1,1.0,True,True
+Jamie Foxx absolutely IS Ray Charles.,jamie foxx absolutely is ray charles.,imdb,1,False,1,0.943,1,0.989,True,True
+Better Than New.,better than new.,amazon,1,False,0,0.383,0,0.006,False,False
+Bacon is hella salty.,bacon is hella salty.,yelp,1,False,1,0.809,1,0.624,True,True
+"Poor service, the waiter made me feel like I was stupid every time he came to the table.","poor service, the waiter made me feel like i was stupid every time he came to the table.",yelp,0,False,0,0.054,0,0.0,True,True
+This fixes all the problems.,this fixes all the problems.,amazon,1,False,1,0.584,1,0.966,True,True
+"Perfect for someone (me) who only likes beer ice cold, or in this case, even colder.","perfect for someone (me) who only likes beer ice cold, or in this case, even colder.",yelp,1,False,0,0.284,1,0.983,False,True
+"Simple, lightweight and great fit.","simple, lightweight and great fit.",amazon,1,False,1,0.994,0,0.445,True,False
+I paid the bill but did not tip because I felt the server did a terrible job.,i paid the bill but did not tip because i felt the server did a terrible job.,yelp,0,True,0,0.026,0,0.001,True,True
+I paid too much.,i paid too much.,imdb,0,False,0,0.067,0,0.001,True,True
+"Great steak, great sides, great wine, amazing desserts.","great steak, great sides, great wine, amazing desserts.",yelp,1,False,1,1.0,1,1.0,True,True
+"I'm terribly disappointed that this film would receive so many awards and accolades, especially when there are far more deserving works of film out there.","i'm terribly disappointed that this film would receive so many awards and accolades, especially when there are far more deserving works of film out there.",imdb,0,False,1,0.705,0,0.28,False,True
+"They have a good selection of food including a massive meatloaf sandwich, a crispy chicken wrap, a delish tuna melt and some tasty burgers.","they have a good selection of food including a massive meatloaf sandwich, a crispy chicken wrap, a delish tuna melt and some tasty burgers.",yelp,1,False,1,0.984,1,0.987,True,True
+"I have this phone and it is a thorn in my side, I really abhor it.","i have this phone and it is a thorn in my side, i really abhor it.",amazon,0,False,1,0.957,0,0.015,False,True
+Sprint - terrible customer service.,sprint - terrible customer service.,amazon,0,False,0,0.012,0,0.0,True,True
+The Buffet at Bellagio was far from what I anticipated.,the buffet at bellagio was far from what i anticipated.,yelp,0,False,0,0.126,0,0.061,True,True
+BLACK WATER is a thriller that manages to completely transcend it's limitations (it's an indie flick) by continually subverting expectations to emerge as an intense experience.,black water is a thriller that manages to completely transcend it's limitations (it's an indie flick) by continually subverting expectations to emerge as an intense experience.,imdb,1,False,0,0.475,0,0.23,False,False
+"Bad script, bad direction and horrible acting make this one plain bad!","bad script, bad direction and horrible acting make this one plain bad!",imdb,0,False,0,0.0,0,0.0,True,True
+"While you don't yet hear Mickey speak, there are tons of sound effects and music throughout the film--something we take for granted now but which was a huge crowd pleaser in 1928.","while you don't yet hear mickey speak, there are tons of sound effects and music throughout the film--something we take for granted now but which was a huge crowd pleaser in 1928.",imdb,1,True,0,0.222,1,0.943,False,True
+Disapointing Results.,disapointing results.,amazon,0,False,0,0.294,0,0.0,True,True
+"Also, I feel like the chips are bought, not made in house.","also, i feel like the chips are bought, not made in house.",yelp,0,True,0,0.385,0,0.181,True,True
+And it was way to expensive.,and it was way to expensive.,yelp,0,False,0,0.337,1,0.803,True,False
+I seriously cannot believe that the owner has so many unexperienced employees that all are running around like chickens with their heads cut off.,i seriously cannot believe that the owner has so many unexperienced employees that all are running around like chickens with their heads cut off.,yelp,0,False,1,0.721,0,0.0,False,True
+Due to this happening on every call I was forced to stop using this headset.,due to this happening on every call i was forced to stop using this headset.,amazon,0,False,1,0.719,0,0.0,False,True
+"I guess it was supposed to be clever twist, then shed some light on the situation, but it was just stupid.","i guess it was supposed to be clever twist, then shed some light on the situation, but it was just stupid.",imdb,0,False,0,0.034,0,0.006,True,True
+This product had a strong rubber/petroleum smell that was unbearable after a while and caused me to return it,this product had a strong rubber/petroleum smell that was unbearable after a while and caused me to return it,amazon,0,False,0,0.103,0,0.001,True,True
+This is a VERY average phone with bad battery life that operates on a weak network.,this is a very average phone with bad battery life that operates on a weak network.,amazon,0,False,0,0.11,0,0.0,True,True
+"The film has great actors, a master director, a significant theme--at least a would-be significant theme, undertone of fifties existential world-weariness, aerial scenes that ought to have thrilled both senses and imagination, and characters about which one might deeply care.","the film has great actors, a master director, a significant theme--at least a would-be significant theme, undertone of fifties existential world-weariness, aerial scenes that ought to have thrilled both senses and imagination, and characters about which one might deeply care.",imdb,1,False,1,0.898,1,1.0,True,True
+I miss it and wish they had one in Philadelphia!,i miss it and wish they had one in philadelphia!,yelp,1,False,1,0.928,1,0.906,True,True
+This is not movie-making.,this is not movie-making.,imdb,0,True,0,0.014,0,0.023,True,True
+Service was slow and not attentive.,service was slow and not attentive.,yelp,0,True,0,0.006,0,0.0,True,True
+Mishima is extremely uninteresting.,mishima is extremely uninteresting.,imdb,0,False,0,0.24,0,0.0,True,True
+I ordered the Voodoo pasta and it was the first time I'd had really excellent pasta since going gluten free several years ago.,i ordered the voodoo pasta and it was the first time i'd had really excellent pasta since going gluten free several years ago.,yelp,1,False,1,0.757,1,0.885,True,True
+Once you get inside you'll be impressed with the place.,once you get inside you'll be impressed with the place.,yelp,1,False,0,0.452,1,0.987,False,True
+My friend loved the salmon tartar.,my friend loved the salmon tartar.,yelp,1,False,1,0.959,1,1.0,True,True
+I had to go to a store and bought a new NOKIA phone which is working great.,i had to go to a store and bought a new nokia phone which is working great.,amazon,1,False,1,0.735,0,0.073,True,False
+"The bipolarity of the ruthless thug (one minute a ruthless killer, the next minute a Luv's diaper commercial) is completely unconvincing.","the bipolarity of the ruthless thug (one minute a ruthless killer, the next minute a luv's diaper commercial) is completely unconvincing.",imdb,0,False,1,0.65,0,0.002,False,True
+"Come hungry, leave happy and stuffed!","come hungry, leave happy and stuffed!",yelp,1,False,1,0.905,1,0.988,True,True
+"Im big fan of RPG games too, but this movie, its a disgrace to any self-respecting RPGer there is.","im big fan of rpg games too, but this movie, its a disgrace to any self-respecting rpger there is.",imdb,0,False,0,0.051,0,0.113,True,True
+"Excellent cast, story line, performances.","excellent cast, story line, performances.",imdb,1,False,1,0.812,1,1.0,True,True
+"The color is even prettier than I thought it would be, and the graphics are incredibly sharp.","the color is even prettier than i thought it would be, and the graphics are incredibly sharp.",amazon,1,False,1,0.502,1,0.99,True,True
+The chicken was deliciously seasoned and had the perfect fry on the outside and moist chicken on the inside.,the chicken was deliciously seasoned and had the perfect fry on the outside and moist chicken on the inside.,yelp,1,False,1,0.975,1,0.997,True,True
+"I know he was a contract player with little control over his scripts, but the acting was as bad as the script.","i know he was a contract player with little control over his scripts, but the acting was as bad as the script.",imdb,0,False,0,0.007,0,0.005,True,True
+WORTHWHILE.,worthwhile.,amazon,1,False,1,0.707,1,0.988,True,True
+It was a riot to see Hugo Weaving play a sex-obsessed gay real estate salesman who uses his clients' houses for his trysts with the flaming Darren (Tom Hollander).,it was a riot to see hugo weaving play a sex-obsessed gay real estate salesman who uses his clients' houses for his trysts with the flaming darren (tom hollander).,imdb,1,False,1,0.883,0,0.075,True,False
+"first of all, there are enough racial stereotypes and racial jokes to offend everyone.","first of all, there are enough racial stereotypes and racial jokes to offend everyone.",imdb,0,False,0,0.192,0,0.005,True,True
+Thoroughly disappointed!,thoroughly disappointed!,yelp,0,False,0,0.036,0,0.0,True,True
+"At around 4 pm I bought it, at around 8pm I started to watch, at around 8.15pm I fast forwarded the remaining film to see if there was anything left watchable for a human being with a brain... but there wasn't.","at around 4 pm i bought it, at around 8pm i started to watch, at around 8.15pm i fast forwarded the remaining film to see if there was anything left watchable for a human being with a brain... but there wasn't.",imdb,0,True,0,0.175,0,0.004,True,True
+It was not good.,it was not good.,yelp,0,True,0,0.005,0,0.001,True,True
+I was particularly pleased with the acting ability of Dwight Schultz.,i was particularly pleased with the acting ability of dwight schultz.,imdb,1,False,0,0.29,1,1.0,False,True
+I LOVED it!,i loved it!,yelp,1,False,1,0.994,1,1.0,True,True
+This movie is also revealing.,this movie is also revealing.,imdb,1,False,1,0.741,1,0.999,True,True
+I love this place.,i love this place.,yelp,1,False,1,0.998,1,1.0,True,True
+Just does not work.,just does not work.,amazon,0,True,0,0.001,0,0.0,True,True
+I am not impressed with this and i would not recommend this item to anyone.,i am not impressed with this and i would not recommend this item to anyone.,amazon,0,True,0,0.052,0,0.475,True,True
+Your brain will attempt to shut-down as part of a primal impulse of self-preservation.,your brain will attempt to shut-down as part of a primal impulse of self-preservation.,imdb,0,False,0,0.056,0,0.005,True,True
+Final Word: This Show is a real torture!!,final word: this show is a real torture!!,imdb,0,False,0,0.25,0,0.161,True,True
+"Mark my words, this is one of those cult films like Evil Dead 2 or Phantasm that people will still be discovering and falling in love with 20, 30, 40 years down the line.","mark my words, this is one of those cult films like evil dead 2 or phantasm that people will still be discovering and falling in love with 20, 30, 40 years down the line.",imdb,1,False,1,0.949,1,0.93,True,True
+I was deeply impressed with the character he played.,i was deeply impressed with the character he played.,imdb,1,False,0,0.483,1,1.0,False,True
+Didn't laugh or even smile once.,didn't laugh or even smile once.,imdb,0,True,0,0.013,1,0.984,True,False
+My husband said she was very rude... did not even apologize for the bad food or anything.,my husband said she was very rude... did not even apologize for the bad food or anything.,yelp,0,True,0,0.001,0,0.0,True,True
+Their daily specials are always a hit with my group.,their daily specials are always a hit with my group.,yelp,1,False,1,0.99,1,0.999,True,True
+Awesome service and food.,awesome service and food.,yelp,1,False,1,0.994,1,1.0,True,True
+But this understated film leaves a lasting impression.,but this understated film leaves a lasting impression.,imdb,1,False,1,0.618,1,0.992,True,True
+The guy who said he's had better dialogue with his potted plants has it right.,the guy who said he's had better dialogue with his potted plants has it right.,imdb,0,False,1,0.893,0,0.013,False,True
+"Food was good, service was good, Prices were good.","food was good, service was good, prices were good.",yelp,1,False,1,0.995,1,0.997,True,True
+My salad had a bland vinegrette on the baby greens and hearts of Palm.,my salad had a bland vinegrette on the baby greens and hearts of palm.,yelp,0,False,1,0.688,1,0.932,False,False
