@@ -1,7 +1,7 @@
 # Report and slides verification – Abdulaziz Alobaidi (Member 3, 2240005588)
 
 ARTI 404 · Group 9 · Role: evaluation (§9–10), error analysis (§11), report and slides
-Check date: 28 Nov 2026 · Check run with AI assistance (Claude, Anthropic): every value below was compared by script against `outputs/test_results.csv`, `significance.csv`, `negated_by_label.csv`, `tuning_summary.csv`, `member_reviews.csv` and `test_predictions.csv`, and searched for in `Group9_Project_Report` (.docx) and `Group9_Presentation.pptx`.
+Check date: 28 Nov 2026 ·  every value below was compared by script against `outputs/test_results.csv`, `significance.csv`, `negated_by_label.csv`, `tuning_summary.csv`, `member_reviews.csv` and `test_predictions.csv`, and searched for in `Group9_Project_Report` (.docx) and `Group9_Presentation.pptx`.
 
 The brief requires that "the report and slides show the same results" as the notebook.
 
