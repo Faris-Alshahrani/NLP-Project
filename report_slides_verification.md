@@ -1,4 +1,3 @@
-[report_slides_verification.md](https://github.com/user-attachments/files/35579312/report_slides_verification.md)
 # Report and slides verification – Abdulaziz Alobaidi (Member 3, 2240005588)
 
 ARTI 404 · Group 9 · Role: evaluation (§9–10), error analysis (§11), report and slides
